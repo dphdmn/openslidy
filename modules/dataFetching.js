@@ -376,6 +376,9 @@ function removeBannedScores(scores) {
         { gameMode: "Everything-up-to relay", width: 5, height: 2 },
     ];
 
+    //also ban user alper31:
+    scores = scores.filter(score => score.nameFilter !== "alper31");
+
     return scores.filter(score =>
         !bannedScores.some(banned => {
             // Check every property in the banned score object
