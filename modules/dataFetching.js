@@ -378,6 +378,8 @@ function removeBannedScores(scores) {
 
     //also ban user alper31:
     scores = scores.filter(score => score.nameFilter !== "alper31");
+    //also ban user nebiloltokatlayan   
+    scores = scores.filter(score => score.nameFilter !== "nebiloltokatlayan");
 
     return scores.filter(score =>
         !bannedScores.some(banned => {
